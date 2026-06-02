@@ -1,0 +1,4 @@
+solana>=0.31.0
+solders>=0.21.0
+requests>=2.28.0
+python-dotenv>=1.0.0
